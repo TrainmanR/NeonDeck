@@ -1,0 +1,24 @@
+# Build outputs and local editor files
+*.exe
+!NeonDeck.exe.config
+*.dll
+*.pdb
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.zip
+
+# Local connection data, diagnostics and signing credentials
+spotify-connection.json
+spotify-client-id.txt
+connection-diagnostic.txt
+settings.json
+*.log
+*.pfx
+*.p12
+*.key
+.env
+.env.*
